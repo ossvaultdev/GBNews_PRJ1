@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GBNews_PRJ1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1bd3ad08c5f4b8acc0a3e53cd166e3fcd6491d2a")]
 [assembly: System.Reflection.AssemblyProductAttribute("GBNews_PRJ1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GBNews_PRJ1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
