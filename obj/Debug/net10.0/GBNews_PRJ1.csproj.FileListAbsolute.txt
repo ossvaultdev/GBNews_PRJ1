@@ -129,3 +129,4 @@ C:\GBNEWS\PROJECTS\GBNews_PRJ1\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlit
 C:\GBNEWS\PROJECTS\GBNews_PRJ1\obj\Debug\net10.0\GBNews_PRJ1.csproj.AssemblyReference.cache
 C:\GBNEWS\PROJECTS\GBNews_PRJ1\obj\Debug\net10.0\compressed\x6kgkt8nmt-{0}-yaro0hq7gn-yaro0hq7gn.gz
 C:\GBNEWS\PROJECTS\GBNews_PRJ1\obj\Debug\net10.0\GBNews_P.F017EC19.Up2Date
+C:\GBNEWS\PROJECTS\GBNews_PRJ1\obj\Debug\net10.0\GBNews_PRJ1.sourcelink.json
